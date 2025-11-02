@@ -1,4 +1,3 @@
-Due to the 100 MB file size limitation on Git, we have uploaded the video to YouTube instead. Thank you for your understanding.
+A demonstration video for this submission has been uploaded to YouTube with anonymous labeling and no identifiable information.
 
-
-Link:https://youtu.be/hyJXCgDcWZA
+Link:  https://youtu.be/hyJXCgDcWZA
